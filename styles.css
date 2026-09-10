@@ -5,12 +5,12 @@ h3 {
 #outer-div {
     /* div alignment within parent */
     max-width: fit-content;
-    margin-inline: auto;
+    margin-inline: 5vw;
     margin-top: 5dvh;
-    border: 0.1rem solid black;
+    /* border: 0.1rem solid black; */
 
     /* child items alignment */
-    padding-inline: 5dvh;
+    padding-inline: 5vw;
     display: flex;
     flex-direction: column;
     justify-content: center;
