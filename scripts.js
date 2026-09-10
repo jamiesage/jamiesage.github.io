@@ -3,6 +3,7 @@
 document.addEventListener("DOMContentLoaded", function () {
     // await new Promise(r => setTimeout(r, 2000));
     const today = new Date()
-    const todayName = today.toLocaleDateString(locale, { weekday: 'long' });
-    document.getElementById("heading-greeting").textContent = "Welcome to my site, this fine " + todayName
+    const todayName = today.toLocaleDateString(undefined, { weekday: 'long' });
+    const greetingHeading = document.getElementById("heading-greeting");
+    greetingHeading && (greetingHeading.textContent = `Welcome to my site, this fine ${todayName}`);
 })
