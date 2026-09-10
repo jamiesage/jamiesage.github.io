@@ -1,3 +1,19 @@
 h3 {
     color: palevioletred;
 }
+
+#outer-div {
+    /* div alignment within parent */
+    max-width: fit-content;
+    margin-inline: auto;
+    margin-top: 5dvh;
+    border: 0.1rem solid black;
+
+    /* child items alignment */
+    padding-inline: 5dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+}
